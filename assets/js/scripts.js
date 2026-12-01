@@ -1073,6 +1073,22 @@ const modalInfos = {
 
 		`,
     },
+
+        materialcomplementar: {
+        ariaLabel: "materialcomplementar",
+        modalSize: "modal-lg",
+        modalTitle: "Material Complementar",
+        modalBody: `
+            <p><strong>BRASIL. Conselho Federal de Enfermagem.</strong> Resolução COFEN nº 564, de 6 de novembro de 2017. Aprova o novo Código de Ética dos Profissionais de Enfermagem. Brasília, DF: COFEN, 2017. Disponível em: <a href="https://www.cofen.gov.br/resolucao-cofen-no-5642017/" target="_blank" rel="noopener noreferrer">https://www.cofen.gov.br/resolucao-cofen-no-5642017/</a>. Acesso em: 5 nov. 2026.</p>
+            <p><strong>BRASIL. Conselho Federal de Medicina.</strong> Código de Ética Médica. Resolução CFM nº 2.217, de 27 de setembro de 2018. Brasília, DF: CFM, 2019. Disponível em: <a href="https://portal.cfm.org.br/images/stories/biblioteca/codigo%20de%20etica%20medica.pdf" target="_blank" rel="noopener noreferrer">https://portal.cfm.org.br/images/stories/biblioteca/codigo%20de%20etica%20medica.pdf</a>. Acesso em: 5 nov. 2026.</p>
+            <p><strong>BRASIL. Conselho Federal de Odontologia.</strong> Resolução CFO nº 118, de 11 de maio de 2012. Aprova o Código de Ética Odontológica. Brasília, DF: CFO, 2012. Disponível em: <a href="https://website.cfo.org.br/wp-content/uploads/2018/03/codigo_etica.pdf" target="_blank" rel="noopener noreferrer">https://website.cfo.org.br/wp-content/uploads/2018/03/codigo_etica.pdf</a>. Acesso em: 5 nov. 2026.</p>
+            <p><strong>BRASIL. Ministério da Saúde.</strong> Código de Conduta Ética dos agentes públicos no âmbito do Ministério da Saúde. Portaria GM/MS nº 947, de 26 de abril de 2022. Brasília, DF: Ministério da Saúde, 2022. Disponível em: <a href="https://bvsms.saude.gov.br/bvs/saudelegis/gm/2022/prt0947_28_04_2022.html" target="_blank" rel="noopener noreferrer">https://bvsms.saude.gov.br/bvs/saudelegis/gm/2022/prt0947_28_04_2022.html</a>. Acesso em: 5 nov. 2026.</p>
+            <p><strong>BRASIL. Ministério da Saúde.</strong> Guia de conduta ética do Ministério da Saúde. Brasília, DF: Ministério da Saúde, [s. d.]. Disponível em: <a href="https://bvsms.saude.gov.br/bvs/publicacoes/guia_conduta_etica_ministerio_saude.pdf" target="_blank" rel="noopener noreferrer">https://bvsms.saude.gov.br/bvs/publicacoes/guia_conduta_etica_ministerio_saude.pdf</a>. Acesso em: 5 nov. 2026.</p>
+            <p><strong>CONFEDERAÇÃO NACIONAL DOS AGENTES COMUNITÁRIOS DE SAÚDE (CONACS).</strong> Código de ética. [S. l.], [s. d.]. Disponível em: <a href="https://contacs.org.br/codigo-de-etica" target="_blank" rel="noopener noreferrer">https://contacs.org.br/codigo-de-etica</a>. Acesso em: 5 nov. 2026.</p>
+            <p><strong>GLOBOPLAY.</strong> Veja algumas ações da escola. Vídeo. Disponível em: <a href="https://globoplay.globo.com/v/12169403/" target="_blank" rel="noopener noreferrer">https://globoplay.globo.com/v/12169403/</a>. Acesso em: 2 fev. 2026.</p>
+        `,
+    },
+    
     glossario: {
         ariaLabel: "glossario",
         modalSize: "modal-lg",
